@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tuğçe & Tayfur - Davetiye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. Sayfa -->
+  <section class="page page1">
+    <div class="bg"></div>
+    <div class="content">
+      <h1 class="names">Tuğçe <span>&</span> Tayfur</h1>
+      <p class="intro">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+      <p class="scroll">Detaylar için aşağı kaydırınız.</p>
+    </div>
+  </section>
+
+  <!-- 2. Sayfa -->
+  <section class="page page2">
+    <div class="content">
+      <h2>Düğün Bilgileri</h2>
+      <p><strong>Adres:</strong> Ezo Davet 33, Denizköşkler, Dr. Sadık Ahmet Cd., 34315 Avcılar/İstanbul</p>
+      <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</p>
+      <p><strong>Saat:</strong> 19:00</p>
+      <p><strong>Nikah:</strong> 19:15</p>
+      <a class="map-btn" href="https://maps.google.com/?q=Ezo+Davet+33+Avcılar+İstanbul" target="_blank" rel="noopener">Yol Tarifi</a>
+      <div id="countdown" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 3. Sayfa -->
+  <section class="page page3">
+    <div class="bg"></div>
+    <div class="content form-wrap">
+      <h2>Katılım Bildirimi</h2>
+      <form action="https://formsubmit.co/tt16052025@gmail.com" method="POST" class="rsvp-form">
+        <input type="hidden" name="_next" value="tesekkur.html">
+        <input type="hidden" name="_captcha" value="false">
+        <label>Adınız Soyadınız</label>
+        <input type="text" name="name" required>
+        <label>Katılımcı Sayısı</label>
+        <input type="number" name="participants" min="1" required>
+        <button type="submit" class="btn">Gönder</button>
+      </form>
+      <p class="note">Gönder butonuna bastıktan sonra teşekkür sayfasına yönlendirileceksiniz.</p>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
